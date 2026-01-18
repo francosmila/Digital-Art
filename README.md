@@ -11,7 +11,7 @@ This is a small practice focused on structuring the main layout of a fully respo
 * [Instagram](https://www.instagram.com/cati.cornio/)
 
 ## Have a Peek 👀
-- []()
+- [Preview](https://francosmila.github.io/Digital-Art/)
 
 ## Installation 
 No installation needed. Just open the folder or double-click the .html file and you’re good to go.
